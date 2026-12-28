@@ -7,28 +7,17 @@
     <meta name="description" content="Choisissez un projet Nesher et répondez à quelques questions pour préparer notre échange.">
     <link rel="shortcut icon" href="favicon.webp" type="image/webp">
     <meta name="theme-color" content="#175746">
-    <link rel="stylesheet" href="mod.css">
-    <link rel="stylesheet" href="pages.css">
-    <link rel="stylesheet" href="questionnaire.css">
-    <link rel="stylesheet" href="responsive.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="questionnaire.css">
 </head>
-<body id="top" class="inner-page">
-    <!-- Navigation -->
-    <nav>
-        <div class="container">
-            <div class="logo"><a href="index.html" class="logo-link" aria-label="Nesher Immobilier – Accueil"><img src="img/logo.webp" alt="Nesher Immobilier"></a> </div>
-            <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navMenu" aria-expanded="false" onclick="toggleMenu()">
-                <span></span><span></span><span></span>
-            </button>
-            <ul id="navMenu">
-                <li><a href="apropos.html" onclick="closeMenu()">À propos</a></li>
-                <li><a href="projet.html" onclick="closeMenu()">Projets</a></li>
-                <li><a href="galerie.html" onclick="closeMenu()">Galerie</a></li>
-                <li><a href="index.html#contact" onclick="closeMenu()">Contact</a></li>
-                <li><a href="index.html#contact" class="nav-cta" onclick="closeMenu()">Demander un devis</a></li>
-            </ul>
-        </div>
-    </nav>
+<body id="top">
+<nav><div class="container">
+<a href="index.html" class="logo-link"><img src="favicon.webp" alt="">NESHER</a>
+<button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navMenu" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+<ul id="navMenu"><li><a href="projet.html">Projets</a></li><li><a href="galerie.html">Galerie</a></li><li><a href="apropos.html">À propos</a></li><li><a href="index.html#contact" class="nav-cta">Demander un devis</a></li></ul>
+</div></nav>
+
 
     <!-- En-tête de page -->
     <header class="page-hero" style="--hero-img: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=80')">
@@ -183,7 +172,8 @@
     </section>
 
     <!-- Footer -->
-    <footer>
+    
+<footer>
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-section">
@@ -196,6 +186,8 @@
                 <div class="footer-section">
                     <h3>Contact</h3>
                     <a href="mailto:hi@nesher.com" class="footer-link">hi@nesher.com</a>
+                    
+                    
                 </div>
                 <div class="footer-section">
                     <h3>Newsletter</h3>
@@ -217,19 +209,10 @@
             </div>
         </div>
     </footer>
-
-    <!-- Boutons d'action flottants (remplacez XXXXXXXXXX par votre numéro, format international sans +) -->
-    <div class="fab-group">
-        <button class="fab fab-top" id="fabTop" aria-label="Retour en haut" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 5l-7 7h4v7h6v-7h4z"/></svg></button>
-        <a class="fab fab-call" href="tel:+225XXXXXXXXXX" aria-label="Appeler"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></a>
-        <a class="fab fab-wa" href="https://wa.me/225XXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg></a>
-    </div>
-
-    <script src="site-config.js"></script>
-    <script src="moder.js"></script>
-    <script src="site-enhancements.js" defer></script>
-    <script src="pages.js"></script>
-    <script src="questionnaire.js"></script>
-    <script src="newsletter.js"></script>
+<div class="bar"><a class="btn btn-outline" href="tel:+225XXXXXXXXXX">Appeler</a><a class="btn btn-outline" href="https://wa.me/225XXXXXXXXXX">WhatsApp</a><a class="btn" href="index.html#contact">Devis</a></div>
+<script src="site-config.js"></script>
+<script src="site-enhancements.js"></script>
+<script src="newsletter.js"></script>
+<script src="questionnaire.js"></script>
 </body>
 </html>

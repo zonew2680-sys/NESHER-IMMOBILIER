@@ -11,341 +11,32 @@
     <meta property="og:description" content="Nesher Immobilier imagine et accompagne des projets d’architecture, de design intérieur et d’aménagement.">
     <link rel="shortcut icon" href="favicon.webp" type="image/webp">
     <meta name="theme-color" content="#175746">
-    <link rel="stylesheet" href="mod.css">
-    
-    <link rel="stylesheet" href="responsive.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
-        <!-- Navigation -->
-    <nav>
-        <div class="container">
-            <div class="logo"><a href="#top" class="logo-link" aria-label="Nesher Immobilier – Accueil"><img src="img/logo.webp" alt="Nesher Immobilier"></a> </div>
-            <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navMenu" aria-expanded="false" onclick="toggleMenu()">
-                <span></span><span></span><span></span>
-            </button>
-            <ul id="navMenu">
-                <li><a href="apropos.html" onclick="closeMenu()">À propos</a></li>
-                <li><a href="projet.html" onclick="closeMenu()">Projets</a></li>
-                <li><a href="galerie.html" onclick="closeMenu()">Galerie</a></li>
-                <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
-                <li><a href="#contact" class="nav-cta" onclick="closeMenu()">Demander un devis</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="big-text" aria-hidden="true">Nesher</div>
-        <div class="hero-copy">
-            <p class="hero-eyebrow">Architecture · Immobilier · Design</p>
-            <h1 class="hero-title">Des espaces pensés pour mieux vivre.</h1>
-            <p class="hero-description">De la première idée à la réalisation, nous concevons des lieux durables, fonctionnels et singuliers, en accord avec votre vision.</p>
-        </div>
-        <div class="hero-actions">
-            <a href="#contact" class="btn btn-light">Prendre rendez-vous</a>
-            <a href="projet.html" class="btn btn-ghost">Découvrir nos projets</a>
-        </div>
-    </section>
-
-    
-
-    <!-- About Section -->
-    <section id="about">
-        <div class="container">
-            <div class="about-grid">
-                <h2>À propos</h2>
-                <div class="about-blocks">
-                    <div class="about-block">
-                        <p>Nesher conçoit et réalise des espaces de vie modernes, durables et pensés pour ceux qui les habitent. De l’idée initiale à la remise des clés, nous vous accompagnons à chaque étape.</p>
-                    </div>
-                    <div class="about-block">
-                        <p>Notre équipe allie vision architecturale, rigueur technique et connaissance du marché immobilier pour valoriser durablement votre investissement.</p>
-                    </div>
-                    <div class="voirplus">
-                        <a href="apropos.html">En savoir plus</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services">
-        <div class="container">
-            <div class="about-grid">
-                <h2>Services</h2>
-                <div class="services-list">
-                    <div class="service-item">
-                        <div class="service-header" onclick="toggleService(0)">
-                            <span class="service-number">01</span>
-                            <h3>Architecture</h3>
-                            <span class="service-icon">+</span>
-                        </div>
-                        <div class="service-content">
-                            <div class="service-content-grid">
-                                <div>
-                                    <p>Nous concevons des bâtiments utiles, durables et profondément liés à leur environnement.</p>
-                                    <div class="service-bullets">
-                                        <div class="bullet-point"><span class="bullet"></span><span>Conception du concept</span></div>
-                                        <div class="bullet-point"><span class="bullet"></span><span>Planification architecturale</span></div>
-                                        <div class="bullet-point"><span class="bullet"></span><span>Visualisation et modélisation 3D</span></div>
-                                        <div class="bullet-point"><span class="bullet"></span><span>Dossiers de construction</span></div>
-                                    </div>
-                                </div>
-                                <img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Architecture" class="service-image">
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="service-item">
-                        <div class="service-header" onclick="toggleService(1)">
-                            <span class="service-number">02</span>
-                            <h3>Design d’intérieur</h3>
-                            <span class="service-icon">+</span>
-                        </div>
-                        <div class="service-content">
-                            <div class="service-content-grid">
-                                <div>
-                                    <p>Au-delà du simple style, nous créons des intérieurs aussi agréables à vivre qu’à regarder.</p>
-                                    <div class="service-bullets">
-                                        <div class="bullet-point"><span class="bullet"></span><span>Identité des espaces</span></div>
-                                        <div class="bullet-point"><span class="bullet"></span><span>Choix des matériaux et finitions</span></div>
-                                        <div class="bullet-point"><span class="bullet"></span><span>Mobilier et conception de l’éclairage</span></div>
-                                        <div class="bullet-point"><span class="bullet"></span><span>Développement des détails</span></div>
-                                    </div>
-                                </div>
-                                <img loading="lazy" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600" alt="Design d’intérieur" class="service-image">
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="service-item">
-                        <div class="service-header" onclick="toggleService(2)">
-                            <span class="service-number">03</span>
-                            <h3>Aménagement des espaces</h3>
-                            <span class="service-icon">+</span>
-                        </div>
-                        <div class="service-content">
-                            <div class="service-content-grid">
-                                <div>
-                                    <p>Nous organisons les espaces autour des personnes, des déplacements et des usages, pour plus de clarté, de confort et d’adaptabilité.</p>
-                                    <div class="service-bullets">
-                                        <div class="bullet-point"><span class="bullet"></span><span>Zonage fonctionnel</span></div>
-                                        <div class="bullet-point"><span class="bullet"></span><span>Conception centrée sur l’humain</span></div>
-                                        <div class="bullet-point"><span class="bullet"></span><span>Stratégie de circulation</span></div>
-                                        <div class="bullet-point"><span class="bullet"></span><span>Flexibilité et usages futurs</span></div>
-                                    </div>
-                                </div>
-                                <img loading="lazy" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600" alt="Aménagement" class="service-image">
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="service-item">
-                        <div class="service-header" onclick="toggleService(3)">
-                            <span class="service-number">04</span>
-                            <h3>Gestion de projet</h3>
-                            <span class="service-icon">+</span>
-                        </div>
-                        <div class="service-content">
-                            <div class="service-content-grid">
-                                <div>
-                                    <p>Nous veillons à ce que votre vision soit livrée dans les délais, dans le budget et selon les plus hauts standards.</p>
-                                    <div class="service-bullets">
-                                        <div class="bullet-point"><span class="bullet"></span><span>Planification du projet</span></div>
-                                        <div class="bullet-point"><span class="bullet"></span><span>Coordination des intervenants</span></div>
-                                        <div class="bullet-point"><span class="bullet"></span><span>Contrôle qualité</span></div>
-                                        <div class="bullet-point"><span class="bullet"></span><span>Suivi du budget et des délais</span></div>
-                                    </div>
-                                </div>
-                                <img loading="lazy" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600" alt="Gestion de projet" class="service-image">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <div class="container">
-            <h2>Projets</h2>
-            <div class="projects-grid">
-                <div class="project">
-                    <img loading="lazy" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800" alt="Villa côtière" class="project-image">
-                    <div>
-                        <h3>Villa côtière</h3>
-                        <div class="project-meta">
-                            <span>Aspen</span>
-                            <span class="bullet"></span>
-                            <span>Résidentiel</span>
-                            <span class="bullet"></span>
-                            <span>2024</span>
-                        </div>
-                        <p>Une réalisation soignée où lumière, matériaux et volumes composent un cadre de vie contemporain et chaleureux.</p>
-                        <a href="discuter-projet.html?projet=villa-cotiere" class="btn btn-outline">Discuter de ce projet</a>
-                    </div>
-                </div>
-
-                <div class="project">
-                    <img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800" alt="Le Loft Willow" class="project-image">
-                    <div>
-                        <h3>Le Loft Willow</h3>
-                        <div class="project-meta">
-                            <span>Aspen</span>
-                            <span class="bullet"></span>
-                            <span>Résidentiel</span>
-                            <span class="bullet"></span>
-                            <span>2024</span>
-                        </div>
-                        <p>Un grand volume ouvert, redécoupé par la lumière et les matières plutôt que par des cloisons.</p>
-                        <a href="discuter-projet.html?projet=loft-willow" class="btn btn-outline">Discuter de ce projet</a>
-                    </div>
-                </div>
-
-                <div class="project">
-                    <img loading="lazy" src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800" alt="Retraite Sunshine" class="project-image">
-                    <div>
-                        <h3>Retraite Sunshine</h3>
-                        <div class="project-meta">
-                            <span>Aspen</span>
-                            <span class="bullet"></span>
-                            <span>Résidentiel</span>
-                            <span class="bullet"></span>
-                            <span>2024</span>
-                        </div>
-                        <p>Une maison calme et lumineuse, pensée pour se retrouver en famille.</p>
-                        <a href="discuter-projet.html?projet=retraite-sunshine" class="btn btn-outline">Discuter de ce projet</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Stats Section -->
-    <section>
-        <div class="container">
-            <p class="small-heading">En chiffres</p>
-            <div class="stats">
-                <div>
-                    <div class="stat-number">316+</div>
-                    <div class="stat-label">Projets réalisés</div>
-                </div>
-                <div>
-                    <div class="stat-number">740+</div>
-                    <div class="stat-label">Clients satisfaits</div>
-                </div>
-                <div>
-                    <div class="stat-number">215+</div>
-                    <div class="stat-label">Transactions cette année</div>
-                </div>
-            </div>
-        <div class="section-cta"><a href="#contact" class="btn btn-solid">Parlons de votre projet</a></div>
-        </div>
-    </section>
-
-    <div class="container" id="gallery">
-        <div class="header">
-            <h2>À la une</h2>
-            <h1 class="title" role="presentation">GALERIE</h1>
-        </div>
-
-        <div class="gallery-grid">
-            <a href="galerie.html" class="gallery-item">
-                <img loading="lazy" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&h=600&fit=crop" alt="Piscine moderne">
-                <span class="gallery-label">Voir la galerie</span>
-            </a>
-
-            <a href="galerie.html" class="gallery-item">
-                <img loading="lazy" src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=800&h=400&fit=crop" alt="Bâtiment moderne">
-                
-                <span class="gallery-label">Voir la galerie</span>
-            </a>
-
-            <a href="galerie.html" class="gallery-item">
-                <img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=400&fit=crop" alt="Intérieur élégant">
-                <span class="gallery-label">Voir la galerie</span>
-            </a>
-
-            <a href="galerie.html" class="gallery-item">
-                <img loading="lazy" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&h=600&fit=crop" alt="Architecture verte">
-                <span class="gallery-label">Voir la galerie</span>
-            </a>
-
-            <a href="galerie.html" class="gallery-item">
-                <img loading="lazy" src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&h=400&fit=crop" alt="Immeuble d’appartements">
-                <span class="gallery-label">Voir la galerie</span>
-            </a>
-
-            <a href="galerie.html" class="gallery-item">
-                <img loading="lazy" src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&h=400&fit=crop" alt="Salon">
-                <span class="gallery-label">Voir la galerie</span>
-            </a>
-
-            <a href="galerie.html" class="gallery-item">
-                <img loading="lazy" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=800&h=600&fit=crop" alt="Architecture moderne">
-                <span class="gallery-label">Voir la galerie</span>
-            </a>
-
-            <a href="galerie.html" class="gallery-item">
-                <img loading="lazy" src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&h=400&fit=crop" alt="Intérieur minimaliste">
-                <span class="gallery-label">Voir la galerie</span>
-            </a>
-        </div>
-    </div>
-
-    <!-- Team Section -->
-    <section id="team">
-        <div class="container">
-            <p class="small-heading">Les visages derrière Nesher</p>
-            <h2>Notre équipe</h2>
-            <div class="team-grid">
-                <article class="team-member">
-                    <img loading="lazy" src="img/team-placeholder.svg" alt="Photo de Prénom Nom" class="team-photo is-placeholder">
-                    <h3>Prénom Nom</h3>
-                    <p class="team-role">Architecte principal</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Reviews Section -->
-    <section id="reviews" class="reviews">
-        <div class="container">
-            <p class="small-heading">Ce que disent nos clients</p>
-            <h2>Avis</h2>
-            <div class="testimonial-slider" id="testimonialSlider">
-                <div class="testimonial-track">
-                    <figure class="testimonial">
-                        <p>« Travailler avec Nesher a été une chance pour notre maison. Nous voulions un espace moderne mais chaleureux et accueillant, et ils ont parfaitement réussi. »</p>
-                        <figcaption>Prénom N. — Propriétaire d’une villa</figcaption>
-                    </figure>
-                    <figure class="testimonial">
-                        <p>« Une équipe à l’écoute, réactive et rigoureuse. Le chantier a respecté les délais et le budget annoncés, du premier plan à la remise des clés. »</p>
-                        <figcaption>Prénom N. — Investisseur immobilier</figcaption>
-                    </figure>
-                    <figure class="testimonial">
-                        <p>« Grâce à Nesher, notre intérieur est devenu fonctionnel et élégant. Chaque détail a été pensé avec soin. Nous les recommandons les yeux fermés. »</p>
-                        <figcaption>Prénom N. — Propriétaire d’un appartement</figcaption>
-                    </figure>
-                </div>
-            </div>
-            <div class="slider-arrows">
-                <button type="button" class="t-arrow" id="tPrev" aria-label="Témoignage précédent">&#8592;</button>
-                <button type="button" class="t-arrow" id="tNext" aria-label="Témoignage suivant">&#8594;</button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <div class="container">
-            <div class="contact-grid">
-                <div>
-                    <h2>Travaillons ensemble</h2>
-                    <p style="color: #667; margin-bottom: 40px;">Si vous souhaitez donner vie à un espace, partagez quelques détails afin que nous puissions vous recontacter et discuter de votre projet.</p>
-                    <form id="contactForm" class="contact-form">
+<nav><div class="container">
+<a href="index.html" class="logo-link"><img src="favicon.webp" alt="">NESHER</a>
+<button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navMenu" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+<ul id="navMenu"><li><a href="projet.html">Projets</a></li><li><a href="galerie.html">Galerie</a></li><li><a href="apropos.html">À propos</a></li><li><a href="index.html#contact" class="nav-cta">Demander un devis</a></li></ul>
+</div></nav>
+<header class="hero"><div><h1>Des espaces pensés pour mieux vivre.</h1><p>Architecture, design intérieur et immobilier. Nous vous accompagnons de la première idée à la remise des clés.</p>
+<div class="actions"><a class="btn" href="#contact">Prendre rendez-vous</a><a class="btn btn-outline" href="projet.html">Voir les projets</a></div></div>
+<img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80" alt="Immeuble d’appartements"></header>
+<section id="projects"><div class="container"><h2>Projets récents</h2><div class="work">
+<a href="discuter-projet.html?projet=villa-cotiere"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80" alt="Villa côtière" loading="lazy"><h3>Villa côtière</h3>Résidentiel, 2024</a><a href="discuter-projet.html?projet=loft-willow"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80" alt="Le Loft Willow" loading="lazy"><h3>Le Loft Willow</h3>Résidentiel, 2024</a><a href="discuter-projet.html?projet=retraite-sunshine"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900&q=80" alt="Retraite Sunshine" loading="lazy"><h3>Retraite Sunshine</h3>Résidentiel, 2024</a>
+</div></div></section>
+<section class="band" id="services"><div class="container"><h2>Ce que nous faisons</h2><div class="cols">
+<div><h3>Architecture</h3><p>Concept, plans, visualisation 3D et dossiers de construction.</p></div><div><h3>Design d’intérieur</h3><p>Matériaux, finitions, mobilier et éclairage.</p></div><div><h3>Aménagement</h3><p>Zonage, circulation et espaces adaptables à vos usages.</p></div><div><h3>Gestion de projet</h3><p>Coordination, contrôle qualité, suivi du budget et des délais.</p></div>
+</div></div></section>
+<section><div class="container"><h2>Comment se déroule votre projet</h2><ol class="steps">
+                <li class="step"><h3>Écoute</h3><p>Un premier rendez-vous pour comprendre votre projet, votre budget et vos contraintes.</p></li>
+                <li class="step"><h3>Conception</h3><p>Plans, volumes et matériaux sont étudiés avec vous, avec des visuels 3D pour décider en confiance.</p></li>
+                <li class="step"><h3>Réalisation</h3><p>Nous coordonnons les intervenants et contrôlons la qualité, les délais et le budget.</p></li>
+                <li class="step"><h3>Remise des clés</h3><p>Réception du chantier, levée des réserves et remise des clés d’un espace prêt à vivre.</p></li>
+            </ol></div></section>
+<section class="band" id="reviews"><div class="container"><h2>Avis de clients</h2><div class="cols"><blockquote><p>« Travailler avec Nesher a été une chance pour notre maison. Nous voulions un espace moderne mais chaleureux et accueillant, et ils ont parfaitement réussi. »</p><footer>Prénom N. — Propriétaire d’une villa</footer></blockquote><blockquote><p>« Une équipe à l’écoute, réactive et rigoureuse. Le chantier a respecté les délais et le budget annoncés, du premier plan à la remise des clés. »</p><footer>Prénom N. — Investisseur immobilier</footer></blockquote><blockquote><p>« Grâce à Nesher, notre intérieur est devenu fonctionnel et élégant. Chaque détail a été pensé avec soin. Nous les recommandons les yeux fermés. »</p><footer>Prénom N. — Propriétaire d’un appartement</footer></blockquote></div></div></section>
+<section id="contact"><div class="container split"><div><h2>Parlons de votre projet</h2><p class="lead">Donnez-nous quelques détails, nous vous recontactons.</p></div><form id="contactForm" class="contact-form">
                         <div class="form-group">
                             <label for="contactName">Votre nom complet</label>
                             <input id="contactName" name="nom" type="text" placeholder="Votre nom" autocomplete="name" required>
@@ -367,15 +58,8 @@
                             <a href="https://wa.me/225XXXXXXXXXX" class="btn btn-outline" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
                         </div>
                         <p class="contact-status" role="status" aria-live="polite">Votre demande sera préparée dans votre messagerie. Aucun envoi automatique n’est effectué depuis cette page.</p>
-                    </form>
-                </div>
-                <img loading="lazy" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Contactez Nesher" class="contact-image">
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
+                    </form></div></section>
+<footer>
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-section">
@@ -383,7 +67,7 @@
                     <a href="apropos.html" class="footer-link">À propos</a>
                     <a href="projet.html" class="footer-link">Projets</a>
                     <a href="galerie.html" class="footer-link">Galerie</a>
-                    <a href="#reviews" class="footer-link">Avis</a>
+                    <a href="index.html#reviews" class="footer-link">Avis</a>
                 </div>
                 <div class="footer-section">
                     <h3>Contact</h3>
@@ -411,17 +95,9 @@
             </div>
         </div>
     </footer>
-
-    <!-- Boutons d'action flottants (remplacez XXXXXXXXXX par votre numéro, format international sans +) -->
-    <div class="fab-group">
-        <button class="fab fab-top" id="fabTop" aria-label="Retour en haut" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 5l-7 7h4v7h6v-7h4z"/></svg></button>
-        <a class="fab fab-call" href="tel:+225XXXXXXXXXX" aria-label="Appeler"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></a>
-        <a class="fab fab-wa" href="https://wa.me/225XXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg></a>
-    </div>
-
-    <script src="site-config.js"></script>
-    <script src="moder.js"></script>
-    <script src="site-enhancements.js" defer></script>
-    <script src="newsletter.js"></script>
+<div class="bar"><a class="btn btn-outline" href="tel:+225XXXXXXXXXX">Appeler</a><a class="btn btn-outline" href="https://wa.me/225XXXXXXXXXX">WhatsApp</a><a class="btn" href="index.html#contact">Devis</a></div>
+<script src="site-config.js"></script>
+<script src="site-enhancements.js"></script>
+<script src="newsletter.js"></script>
 </body>
 </html>
