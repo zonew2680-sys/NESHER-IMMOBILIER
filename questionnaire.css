@@ -1,0 +1,211 @@
+/* ===== Page « Discuter d'un projet » : style du questionnaire =====
+   À charger après mod.css et pages.css. Mêmes couleurs et arrondis que le reste du site. */
+
+.q-form, .q-recap {
+  --q-green: #175746;
+  --q-deep: #0a2a21;
+  --q-tint: #eef5f2;
+  --q-line: #d5ddd9;
+  --q-text: #1d2623;
+  --q-muted: #667;
+  max-width: 960px;
+  margin: 0 auto;
+  color: var(--q-text);
+}
+
+/* ---------- Étapes ---------- */
+.q-step {
+  border: 0;
+  border-top: 2px solid var(--q-green);
+  margin: 0 0 72px;
+  padding: 30px 0 0;
+  min-width: 0;
+}
+.q-step legend {
+  float: left;               /* garde la légende dans le flux, sous le filet vert */
+  width: 100%;
+  padding: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  font-size: clamp(26px, 3.4vw, 36px);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--q-deep);
+}
+.q-step legend + * { clear: both; }
+.q-step legend .n { font-size: 18px; font-weight: 400; color: #999; min-width: 26px; }
+
+.q-hint { max-width: 620px; margin: 14px 0 0; color: var(--q-muted); }
+.q-sub { display: block; margin: 38px 0 14px; font-size: 17px; font-weight: 500; color: var(--q-text); }
+.q-hint + .q-projects, .q-hint + .q-sub { margin-top: 28px; }
+.q-step legend + .q-sub { margin-top: 26px; }
+
+/* ---------- Choix : sélecteurs natifs masqués, états sur .choice-box ---------- */
+.choice { position: relative; display: block; cursor: pointer; }
+.choice input {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  margin: 0; opacity: 0; cursor: pointer;
+}
+.choice-list { display: flex; flex-wrap: wrap; gap: 10px; }
+.choice-list .choice { display: inline-block; }
+
+.choice-list .choice-box {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 11px 22px;
+  border: 1px solid var(--q-green); border-radius: 999px;
+  background: #fff; color: var(--q-green);
+  font-size: 15px; line-height: 1.3;
+  transition: background-color .2s, color .2s, box-shadow .2s;
+}
+.choice-list .choice:hover .choice-box { background: var(--q-tint); }
+.choice-list input:checked + .choice-box { background: var(--q-green); color: #fff; }
+.choice-list input[type="checkbox"]:checked + .choice-box::before {
+  content: "✓"; font-size: 13px; line-height: 1;
+}
+.choice input:focus-visible + .choice-box { outline: 2px solid var(--q-green); outline-offset: 3px; }
+
+/* ---------- Choix du projet : cartes photo ---------- */
+.q-projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.pick .choice-box {
+  position: relative; display: flex; flex-direction: column; height: 100%;
+  overflow: hidden; background: #fff;
+  border: 1px solid var(--q-line); border-radius: 8px;
+  transition: border-color .2s, box-shadow .2s;
+}
+.pick img {
+  display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
+  transition: transform .5s ease;
+}
+.pick:hover img { transform: scale(1.04); }
+.pick .thumb-wrap { overflow: hidden; }
+.pick-text { display: flex; flex-direction: column; gap: 4px; padding: 16px 18px 18px; }
+.pick-name { font-size: 19px; font-weight: 500; color: var(--q-deep); }
+.pick-meta { font-size: 14px; color: var(--q-muted); }
+
+.pick:hover .choice-box { border-color: var(--q-green); }
+.pick input:checked + .choice-box {
+  border-color: var(--q-green);
+  box-shadow: 0 0 0 2px var(--q-green);
+}
+.pick input:checked + .choice-box::after {
+  content: "✓";
+  position: absolute; top: 12px; right: 12px;
+  width: 30px; height: 30px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--q-green); color: #fff; font-size: 16px; line-height: 1;
+}
+.pick input:checked + .choice-box .pick-name { color: var(--q-green); }
+.pick input:focus-visible + .choice-box { outline: 2px solid var(--q-green); outline-offset: 4px; }
+
+.pick-other { grid-column: 1 / -1; }
+.pick-other .choice-box {
+  flex-direction: row; align-items: center; height: auto;
+  border-style: dashed; background: #f8f8f8;
+}
+.pick-other .pick-text { padding: 22px 24px; }
+.pick-other input:checked + .choice-box { border-style: solid; background: var(--q-tint); }
+.pick-other input:checked + .choice-box::after { top: 50%; right: 20px; transform: translateY(-50%); }
+
+/* ---------- Champs de saisie ---------- */
+.q-row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 28px; }
+.q-step legend + .q-row { margin-top: 26px; }
+.q-form .form-group { margin: 0 0 24px; }
+.q-row .form-group { margin-bottom: 0; }
+.q-row + .form-group { margin-top: 24px; }
+.q-form .form-group label {
+  display: block; margin-bottom: 8px;
+  font-size: 15px; font-weight: 500; color: var(--q-text);
+}
+.q-form input[type="text"], .q-form input[type="number"], .q-form input[type="tel"],
+.q-form input[type="email"], .q-form textarea {
+  display: block; width: 100%; box-sizing: border-box;
+  padding: 14px 16px;
+  background: #fff; color: var(--q-text);
+  border: 1px solid var(--q-line); border-radius: 8px;
+  font: inherit; font-size: 16px; line-height: 1.4;
+  transition: border-color .2s, box-shadow .2s;
+}
+.q-form textarea { min-height: 130px; resize: vertical; }
+.q-form input::placeholder, .q-form textarea::placeholder { color: #9aa5a0; }
+.q-form input[type="text"]:hover, .q-form input[type="number"]:hover, .q-form input[type="tel"]:hover,
+.q-form input[type="email"]:hover, .q-form textarea:hover { border-color: #9db3ab; }
+.q-form input[type="text"]:focus, .q-form input[type="number"]:focus, .q-form input[type="tel"]:focus,
+.q-form input[type="email"]:focus, .q-form textarea:focus {
+  outline: none; border-color: var(--q-green); box-shadow: 0 0 0 3px rgba(23,87,70,.18);
+}
+.q-form input:user-invalid, .q-form textarea:user-invalid { border-color: #b3261e; }
+.q-form input:user-invalid:focus { box-shadow: 0 0 0 3px rgba(179,38,30,.16); }
+
+/* ---------- Envoi ---------- */
+.q-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
+.q-form .q-actions button[type="submit"] {
+  padding: 17px 40px; border: 0; border-radius: 999px;
+  background: var(--q-green); color: #fff;
+  font: inherit; font-size: 16px; font-weight: 500; cursor: pointer;
+  transition: background-color .2s;
+}
+.q-form .q-actions button[type="submit"]:hover { background: var(--q-deep); }
+.q-note { max-width: 560px; margin: 18px 0 0; font-size: 14px; color: var(--q-muted); }
+
+/* ---------- Récapitulatif ---------- */
+.q-recap-title {
+  margin: 0 0 6px; font-size: clamp(30px, 4vw, 44px); font-weight: 500;
+  line-height: 1.1; color: var(--q-deep);
+}
+.q-recap-title:focus { outline: none; }
+.q-recap-box {
+  margin: 28px 0 30px; padding: 28px 30px;
+  background: #f8f8f8; border-left: 3px solid var(--q-green); border-radius: 0 8px 8px 0;
+  font-size: 16px; line-height: 1.75; white-space: pre-wrap; overflow-wrap: anywhere;
+  max-width: 720px;
+}
+.q-recap .q-actions { margin-top: 0; }
+
+/* Boutons du récapitulatif : couleurs forcées (fond clair de la page) */
+.q-recap .q-actions .btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 15px 30px; border-radius: 999px;
+  font: inherit; font-size: 15px; font-weight: 500; line-height: 1.2;
+  text-decoration: none; cursor: pointer;
+  transition: background-color .2s, color .2s, border-color .2s;
+}
+.q-recap .q-actions .btn.btn-solid {
+  background: var(--q-green); color: #fff; border: 1px solid var(--q-green);
+}
+.q-recap .q-actions .btn.btn-solid:hover,
+.q-recap .q-actions .btn.btn-solid:focus-visible {
+  background: var(--q-deep); border-color: var(--q-deep); color: #fff;
+}
+.q-recap .q-actions .btn.btn-outline {
+  background: #fff; color: var(--q-green); border: 1px solid var(--q-green);
+}
+.q-recap .q-actions .btn.btn-outline:hover,
+.q-recap .q-actions .btn.btn-outline:focus-visible {
+  background: var(--q-green); color: #fff; border-color: var(--q-green);
+}
+.q-recap .q-actions .btn:focus-visible { outline: 2px solid var(--q-green); outline-offset: 3px; }
+
+@media (max-width: 900px) {
+  .q-projects { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+}
+@media (max-width: 768px) {
+  .q-step { margin-bottom: 52px; padding-top: 24px; }
+  .q-step legend { gap: 12px; }
+  .q-row { grid-template-columns: 1fr; gap: 20px; }
+  .q-sub { margin-top: 32px; }
+  .q-form .q-actions button[type="submit"], .q-recap .q-actions .btn, .q-recap .q-actions button { width: 100%; }
+  .q-recap-box { padding: 22px 20px; }
+}
+@media (max-width: 480px) {
+  .q-projects { grid-template-columns: 1fr; }
+  .pick:not(.pick-other) .choice-box { flex-direction: row; }
+  .pick:not(.pick-other) img { width: 120px; aspect-ratio: 1; flex: none; }
+  .pick:not(.pick-other) .pick-text { justify-content: center; padding: 12px 14px; }
+  .pick:not(.pick-other) input:checked + .choice-box::after { top: 8px; right: 8px; width: 24px; height: 24px; font-size: 13px; }
+  .choice-list .choice-box { padding: 10px 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pick img, .pick .choice-box, .choice-list .choice-box,
+  .q-form input, .q-form textarea, .q-form .q-actions button { transition: none; }
+}   

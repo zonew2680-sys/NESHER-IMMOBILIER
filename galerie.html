@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie | Nesher Immobilier</title>
+    <meta name="description" content="La galerie photo de Nesher Immobilier : extérieurs et intérieurs de nos réalisations.">
+    <link rel="shortcut icon" href="favicon.webp" type="image/webp">
+    <meta name="theme-color" content="#175746">
+    <link rel="stylesheet" href="mod.css">
+    <link rel="stylesheet" href="pages.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body id="top" class="inner-page">
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo"><a href="index.html" class="logo-link" aria-label="Nesher Immobilier – Accueil"><img src="img/logo.webp" alt="Nesher Immobilier"></a> </div>
+            <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navMenu" aria-expanded="false" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+            <ul id="navMenu">
+                <li><a href="apropos.html" onclick="closeMenu()">À propos</a></li>
+                <li><a href="projet.html" onclick="closeMenu()">Projets</a></li>
+                <li><a href="galerie.html" onclick="closeMenu()">Galerie</a></li>
+                <li><a href="index.html#contact" onclick="closeMenu()">Contact</a></li>
+                <li><a href="index.html#contact" class="nav-cta" onclick="closeMenu()">Demander un devis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- En-tête de page -->
+    <header class="page-hero" style="--hero-img: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80')">
+        <div class="container">
+            <p class="small-heading">Nesher Immobilier</p>
+            <h1>Galerie</h1>
+            <p class="page-hero-lead">Extérieurs et intérieurs, en images.</p>
+        </div>
+    </header>
+
+    <section id="gallery">
+        <div class="container">
+            <h2>En images</h2>
+            <p class="lead">Extérieurs et intérieurs de nos réalisations. Cliquez sur une photo pour l’agrandir.</p>
+            <div class="filters-wrap">
+                <div class="filters" role="group" aria-label="Filtrer les photos">
+                    <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Toutes</button>
+                    <button type="button" class="filter-btn" data-filter="exterieurs" aria-pressed="false">Extérieurs</button>
+                    <button type="button" class="filter-btn" data-filter="interieurs" aria-pressed="false">Intérieurs</button>
+                </div>
+                <p class="filter-count" data-one="photo" data-many="photos" aria-live="polite"></p>
+            </div>
+            <div class="g-grid">
+                <a href="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80" class="g-item" data-cat="exterieurs"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&h=600&fit=crop&q=80" alt="Piscine moderne" loading="lazy"><span class="g-caption">Piscine moderne</span></a>
+                <a href="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=1600&q=80" class="g-item" data-cat="exterieurs"><img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=800&h=900&fit=crop&q=80" alt="Bâtiment moderne" loading="lazy"><span class="g-caption">Bâtiment moderne</span></a>
+                <a href="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600&q=80" class="g-item" data-cat="interieurs"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=700&fit=crop&q=80" alt="Intérieur élégant" loading="lazy"><span class="g-caption">Intérieur élégant</span></a>
+                <a href="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1600&q=80" class="g-item" data-cat="interieurs"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&h=850&fit=crop&q=80" alt="Architecture verte" loading="lazy"><span class="g-caption">Architecture verte</span></a>
+                <a href="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1600&q=80" class="g-item" data-cat="exterieurs"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&h=800&fit=crop&q=80" alt="Immeuble d’appartements" loading="lazy"><span class="g-caption">Immeuble d’appartements</span></a>
+                <a href="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=1600&q=80" class="g-item" data-cat="interieurs"><img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&h=600&fit=crop&q=80" alt="Salon" loading="lazy"><span class="g-caption">Salon</span></a>
+                <a href="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1600&q=80" class="g-item" data-cat="exterieurs"><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=800&h=900&fit=crop&q=80" alt="Architecture moderne" loading="lazy"><span class="g-caption">Architecture moderne</span></a>
+                <a href="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1600&q=80" class="g-item" data-cat="interieurs"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&h=650&fit=crop&q=80" alt="Intérieur minimaliste" loading="lazy"><span class="g-caption">Intérieur minimaliste</span></a>
+                <a href="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=80" class="g-item" data-cat="exterieurs"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=750&fit=crop&q=80" alt="Villa côtière" loading="lazy"><span class="g-caption">Villa côtière</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appel à l'action -->
+    <section class="cta-band">
+        <div class="container">
+            <h2>Un espace comme celui-ci ?</h2>
+            <p>Dites-nous ce que vous imaginez. Nous vous proposons une première approche lors d’un rendez-vous.</p>
+            <a href="index.html#contact" class="btn btn-light">Prendre rendez-vous</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <a href="apropos.html" class="footer-link">À propos</a>
+                    <a href="projet.html" class="footer-link">Projets</a>
+                    <a href="galerie.html" class="footer-link">Galerie</a>
+                    <a href="index.html#reviews" class="footer-link">Avis</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:hi@nesher.com" class="footer-link">hi@nesher.com</a>
+                    <a href="#" class="footer-link">Twitter</a>
+                    <a href="#" class="footer-link">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <form class="newsletter-form" novalidate>
+                        <div class="form-group">
+                            <label>Votre adresse e-mail</label>
+                            <input type="email" name="email" autocomplete="email" inputmode="email" placeholder="vous@exemple.com" required>
+                        </div>
+                        <div class="nl-hp" aria-hidden="true"><label>Ne pas remplir</label><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+                        <button type="submit">S’abonner</button>
+                        <p class="nl-status" role="status" aria-live="polite"></p>
+                        <p class="nl-note">En vous abonnant, vous acceptez de recevoir nos actualités. Désinscription à tout moment. <a href="confidentialite.html">Confidentialité</a></p>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Politique de confidentialité</a></div>
+                <p>© 2026 Nesher Immobilier. Tous droits réservés. Développé par HUEHA</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Boutons d'action flottants (remplacez XXXXXXXXXX par votre numéro, format international sans +) -->
+    <div class="fab-group">
+        <button class="fab fab-top" id="fabTop" aria-label="Retour en haut" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 5l-7 7h4v7h6v-7h4z"/></svg></button>
+        <a class="fab fab-call" href="tel:+225XXXXXXXXXX" aria-label="Appeler"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></a>
+        <a class="fab fab-wa" href="https://wa.me/225XXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg></a>
+    </div>
+
+    <script src="site-config.js"></script>
+    <script src="moder.js"></script>
+    <script src="site-enhancements.js" defer></script>
+    <script src="pages.js"></script>
+    <script src="newsletter.js"></script>
+</body>
+</html>

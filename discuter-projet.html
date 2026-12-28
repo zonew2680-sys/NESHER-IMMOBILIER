@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discuter d’un projet | Nesher Immobilier</title>
+    <meta name="description" content="Choisissez un projet Nesher et répondez à quelques questions pour préparer notre échange.">
+    <link rel="shortcut icon" href="favicon.webp" type="image/webp">
+    <meta name="theme-color" content="#175746">
+    <link rel="stylesheet" href="mod.css">
+    <link rel="stylesheet" href="pages.css">
+    <link rel="stylesheet" href="questionnaire.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body id="top" class="inner-page">
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo"><a href="index.html" class="logo-link" aria-label="Nesher Immobilier – Accueil"><img src="img/logo.webp" alt="Nesher Immobilier"></a> </div>
+            <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navMenu" aria-expanded="false" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+            <ul id="navMenu">
+                <li><a href="apropos.html" onclick="closeMenu()">À propos</a></li>
+                <li><a href="projet.html" onclick="closeMenu()">Projets</a></li>
+                <li><a href="galerie.html" onclick="closeMenu()">Galerie</a></li>
+                <li><a href="index.html#contact" onclick="closeMenu()">Contact</a></li>
+                <li><a href="index.html#contact" class="nav-cta" onclick="closeMenu()">Demander un devis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- En-tête de page -->
+    <header class="page-hero" style="--hero-img: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=80')">
+        <div class="container">
+            <p class="small-heading">Nesher Immobilier</p>
+            <h1>Discuter d’un projet</h1>
+            <p class="page-hero-lead">Choisissez un projet, répondez à quelques questions : nous préparons notre échange.</p>
+        </div>
+    </header>
+
+    <section id="questionnaire">
+        <div class="container">
+            <form id="qForm" class="q-form">
+                <fieldset class="q-step">
+                    <legend><span class="n">01</span>Quel projet vous intéresse ?</legend>
+                    <p class="q-hint">Sélectionnez une réalisation qui ressemble à ce que vous imaginez, ou choisissez « Un autre projet ».</p>
+                    <div class="q-projects">
+                    <label class="choice pick">
+                        <input type="radio" name="projet" value="villa-cotiere" data-name="Villa côtière" data-meta="Aspen, Résidentiel, 2024" required>
+                        <span class="choice-box"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&q=80" alt="" loading="lazy"><span class="pick-text"><span class="pick-name">Villa côtière</span><span class="pick-meta">Aspen – Résidentiel – 2024</span></span></span>
+                    </label>
+                    <label class="choice pick">
+                        <input type="radio" name="projet" value="loft-willow" data-name="Le Loft Willow" data-meta="Aspen, Résidentiel, 2024" required>
+                        <span class="choice-box"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=500&q=80" alt="" loading="lazy"><span class="pick-text"><span class="pick-name">Le Loft Willow</span><span class="pick-meta">Aspen – Résidentiel – 2024</span></span></span>
+                    </label>
+                    <label class="choice pick">
+                        <input type="radio" name="projet" value="retraite-sunshine" data-name="Retraite Sunshine" data-meta="Aspen, Résidentiel, 2024" required>
+                        <span class="choice-box"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=500&q=80" alt="" loading="lazy"><span class="pick-text"><span class="pick-name">Retraite Sunshine</span><span class="pick-meta">Aspen – Résidentiel – 2024</span></span></span>
+                    </label>
+                    <label class="choice pick">
+                        <input type="radio" name="projet" value="residence-palmiers" data-name="Résidence Les Palmiers" data-meta="Abidjan, Immeuble, 2025" required>
+                        <span class="choice-box"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=500&q=80" alt="" loading="lazy"><span class="pick-text"><span class="pick-name">Résidence Les Palmiers</span><span class="pick-meta">Abidjan – Immeuble – 2025</span></span></span>
+                    </label>
+                    <label class="choice pick">
+                        <input type="radio" name="projet" value="tour-horizon" data-name="Tour Horizon" data-meta="Abidjan, Immeuble, 2025" required>
+                        <span class="choice-box"><img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=500&q=80" alt="" loading="lazy"><span class="pick-text"><span class="pick-name">Tour Horizon</span><span class="pick-meta">Abidjan – Immeuble – 2025</span></span></span>
+                    </label>
+                    <label class="choice pick">
+                        <input type="radio" name="projet" value="appartement-lumiere" data-name="Appartement Lumière" data-meta="Abidjan, Intérieur, 2025" required>
+                        <span class="choice-box"><img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=500&q=80" alt="" loading="lazy"><span class="pick-text"><span class="pick-name">Appartement Lumière</span><span class="pick-meta">Abidjan – Intérieur – 2025</span></span></span>
+                    </label>
+                    <label class="choice pick pick-other">
+                        <input type="radio" name="projet" value="autre" data-name="Nouveau projet" data-meta="nouveau projet" required>
+                        <span class="choice-box"><span class="pick-text"><span class="pick-name">Un autre projet</span><span class="pick-meta">Le vôtre, à partir de zéro</span></span></span>
+                    </label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="q-step">
+                    <legend><span class="n">02</span>Votre projet</legend>
+                    <span class="q-sub">De quel type de projet s’agit-il ?</span>
+                    <div class="choice-list">
+                    <label class="choice"><input type="radio" name="type" value="Construction neuve"><span class="choice-box">Construction neuve</span></label>
+                    <label class="choice"><input type="radio" name="type" value="Rénovation"><span class="choice-box">Rénovation</span></label>
+                    <label class="choice"><input type="radio" name="type" value="Aménagement intérieur"><span class="choice-box">Aménagement intérieur</span></label>
+                    <label class="choice"><input type="radio" name="type" value="Investissement locatif"><span class="choice-box">Investissement locatif</span></label>
+                    <label class="choice"><input type="radio" name="type" value="Autre"><span class="choice-box">Autre</span></label>
+                    </div>
+                    <span class="q-sub">Qu’est-ce qui compte le plus pour vous ? (plusieurs choix possibles)</span>
+                    <div class="choice-list">
+                    <label class="choice"><input type="checkbox" name="interets" value="Le style et l’architecture"><span class="choice-box">Le style et l’architecture</span></label>
+                    <label class="choice"><input type="checkbox" name="interets" value="Les matériaux"><span class="choice-box">Les matériaux</span></label>
+                    <label class="choice"><input type="checkbox" name="interets" value="La distribution des espaces"><span class="choice-box">La distribution des espaces</span></label>
+                    <label class="choice"><input type="checkbox" name="interets" value="La lumière naturelle"><span class="choice-box">La lumière naturelle</span></label>
+                    <label class="choice"><input type="checkbox" name="interets" value="Le budget"><span class="choice-box">Le budget</span></label>
+                    <label class="choice"><input type="checkbox" name="interets" value="La rentabilité"><span class="choice-box">La rentabilité</span></label>
+                    </div>
+                    <span class="q-sub">Quels services souhaitez-vous ? (plusieurs choix possibles)</span>
+                    <div class="choice-list">
+                    <label class="choice"><input type="checkbox" name="services" value="Architecture"><span class="choice-box">Architecture</span></label>
+                    <label class="choice"><input type="checkbox" name="services" value="Design d’intérieur"><span class="choice-box">Design d’intérieur</span></label>
+                    <label class="choice"><input type="checkbox" name="services" value="Aménagement des espaces"><span class="choice-box">Aménagement des espaces</span></label>
+                    <label class="choice"><input type="checkbox" name="services" value="Gestion de projet"><span class="choice-box">Gestion de projet</span></label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="q-step">
+                    <legend><span class="n">03</span>Les détails</legend>
+                    <div class="q-row">
+                        <div class="form-group">
+                            <label for="surface">Surface approximative (m²)</label>
+                            <input id="surface" name="surface" type="number" min="0" inputmode="numeric" placeholder="Ex. 150">
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">Budget estimé (facultatif)</label>
+                            <input id="budget" name="budget" type="text" placeholder="Ex. 50 000 000 FCFA">
+                        </div>
+                    </div>
+                    <span class="q-sub">Quand souhaitez-vous démarrer ?</span>
+                    <div class="choice-list">
+                    <label class="choice"><input type="radio" name="delai" value="Dès que possible"><span class="choice-box">Dès que possible</span></label>
+                    <label class="choice"><input type="radio" name="delai" value="Dans les 3 mois"><span class="choice-box">Dans les 3 mois</span></label>
+                    <label class="choice"><input type="radio" name="delai" value="Dans 3 à 6 mois"><span class="choice-box">Dans 3 à 6 mois</span></label>
+                    <label class="choice"><input type="radio" name="delai" value="Plus tard"><span class="choice-box">Plus tard</span></label>
+                    <label class="choice"><input type="radio" name="delai" value="Je ne sais pas encore"><span class="choice-box">Je ne sais pas encore</span></label>
+                    </div>
+                    <span class="q-sub">Avez-vous déjà un terrain ou un bien ?</span>
+                    <div class="choice-list">
+                    <label class="choice"><input type="radio" name="terrain" value="J’ai déjà un terrain"><span class="choice-box">J’ai déjà un terrain</span></label>
+                    <label class="choice"><input type="radio" name="terrain" value="J’ai déjà un bien"><span class="choice-box">J’ai déjà un bien</span></label>
+                    <label class="choice"><input type="radio" name="terrain" value="Je suis en recherche"><span class="choice-box">Je suis en recherche</span></label>
+                    <label class="choice"><input type="radio" name="terrain" value="Je ne sais pas encore"><span class="choice-box">Je ne sais pas encore</span></label>
+                    </div>
+                    <div class="form-group" style="margin-top: 26px;">
+                        <label for="message">Quelque chose à ajouter ? (facultatif)</label>
+                        <textarea id="message" name="message" placeholder="Une envie, une contrainte, une question…"></textarea>
+                    </div>
+                </fieldset>
+
+                <fieldset class="q-step">
+                    <legend><span class="n">04</span>Vos coordonnées</legend>
+                    <div class="q-row">
+                        <div class="form-group">
+                            <label for="nom">Votre nom complet</label>
+                            <input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="tel">Votre numéro de téléphone</label>
+                            <input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="+xxxxxxxxx" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Votre adresse e-mail (facultatif)</label>
+                        <input id="email" name="email" type="email" autocomplete="email" placeholder="exemple@gmail.com">
+                    </div>
+                    <span class="q-sub">Comment préférez-vous être contacté(e) ?</span>
+                    <div class="choice-list">
+                    <label class="choice"><input type="radio" name="contact" value="Téléphone"><span class="choice-box">Téléphone</span></label>
+                    <label class="choice"><input type="radio" name="contact" value="WhatsApp"><span class="choice-box">WhatsApp</span></label>
+                    <label class="choice"><input type="radio" name="contact" value="E-mail"><span class="choice-box">E-mail</span></label>
+                    </div>
+                </fieldset>
+
+                <div class="q-actions">
+                    <button type="submit">Voir mon récapitulatif</button>
+                </div>
+                <p class="q-note">Rien n’est envoyé à cette étape : vous vérifiez vos réponses, puis vous les envoyez par WhatsApp ou par e-mail.</p>
+            </form>
+
+            <div id="qRecap" class="q-recap" hidden>
+                <p id="qRecapTitle" class="q-recap-title" tabindex="-1">Votre récapitulatif</p>
+                <p class="q-hint">Vérifiez vos réponses, puis envoyez-les-nous.</p>
+                <div id="qRecapText" class="q-recap-box"></div>
+                <div class="q-actions">
+                    <a id="qWa" class="btn btn-solid" href="#" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+                    <a id="qMail" class="btn btn-outline" href="#">Envoyer par e-mail</a>
+                    <button type="button" id="qCopy" class="btn btn-outline">Copier le récapitulatif</button>
+                    <button type="button" id="qEdit" class="btn btn-outline">Modifier mes réponses</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <a href="apropos.html" class="footer-link">À propos</a>
+                    <a href="projet.html" class="footer-link">Projets</a>
+                    <a href="galerie.html" class="footer-link">Galerie</a>
+                    <a href="#reviews" class="footer-link">Avis</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:hi@nesher.com" class="footer-link">hi@nesher.com</a>
+                    <a href="#" class="footer-link">Twitter</a>
+                    <a href="#" class="footer-link">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <form class="newsletter-form" novalidate>
+                        <div class="form-group">
+                            <label>Votre adresse e-mail</label>
+                            <input type="email" name="email" autocomplete="email" inputmode="email" placeholder="vous@exemple.com" required>
+                        </div>
+                        <div class="nl-hp" aria-hidden="true"><label>Ne pas remplir</label><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+                        <button type="submit">S’abonner</button>
+                        <p class="nl-status" role="status" aria-live="polite"></p>
+                        <p class="nl-note">En vous abonnant, vous acceptez de recevoir nos actualités. Désinscription à tout moment. <a href="confidentialite.html">Confidentialité</a></p>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Politique de confidentialité</a></div>
+                <p>© 2026 Nesher Immobilier. Tous droits réservés. Développé par HUEHA</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Boutons d'action flottants (remplacez XXXXXXXXXX par votre numéro, format international sans +) -->
+    <div class="fab-group">
+        <button class="fab fab-top" id="fabTop" aria-label="Retour en haut" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 5l-7 7h4v7h6v-7h4z"/></svg></button>
+        <a class="fab fab-call" href="tel:+225XXXXXXXXXX" aria-label="Appeler"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></a>
+        <a class="fab fab-wa" href="https://wa.me/225XXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg></a>
+    </div>
+
+    <script src="site-config.js"></script>
+    <script src="moder.js"></script>
+    <script src="site-enhancements.js" defer></script>
+    <script src="pages.js"></script>
+    <script src="questionnaire.js"></script>
+    <script src="newsletter.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentions légales | Nesher Immobilier</title>
+    <link rel="shortcut icon" href="favicon.webp" type="image/webp">
+    <meta name="theme-color" content="#175746">
+    <meta name="robots" content="noindex, follow">
+    <link rel="stylesheet" href="mod.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body id="top">
+    <nav class="scrolled">
+        <div class="container">
+            <div class="logo"><a href="index.html" class="logo-link" aria-label="Nesher Immobilier – Accueil"><img src="img/logo.webp" alt="Nesher Immobilier"></a></div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="navMenu">
+                <li><a href="apropos.html" onclick="closeMenu()">À propos</a></li>
+                <li><a href="projet.html" onclick="closeMenu()">Projets</a></li>
+                <li><a href="galerie.html" onclick="closeMenu()">Galerie</a></li>
+                <li><a href="index.html#contact" onclick="closeMenu()">Contact</a></li>
+                <li><a href="index.html#contact" class="nav-cta" onclick="closeMenu()">Demander un devis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="legal-hero">
+        <h1>Mentions légales</h1>
+        <p>Informations légales relatives au site</p>
+    </header>
+
+    <main class="legal-content">
+        <h2>Éditeur du site</h2>
+        <p>Le site <strong>Nesher Immobilier</strong> est édité par <span class="todo">[Raison sociale et forme juridique]</span>, au capital de <span class="todo">[montant]</span>, immatriculée au RCCM sous le numéro <span class="todo">[numéro RCCM]</span>.</p>
+        <p>Siège social : <span class="todo">[adresse complète, Abidjan, Côte d’Ivoire]</span><br>
+        Téléphone : <span class="todo">[+225 XX XX XX XX XX]</span><br>
+        E-mail : <a href="mailto:hi@nesher.com">hi@nesher.com</a></p>
+        <p>Directeur de la publication : <span class="todo">[Prénom Nom]</span></p>
+
+        <h2>Hébergement</h2>
+        <p>Le site est hébergé par <span class="todo">[nom de l’hébergeur]</span>, <span class="todo">[adresse de l’hébergeur]</span>.</p>
+
+        <h2>Conception et développement</h2>
+        <p>Site conçu et développé par HUEHA.</p>
+
+        <h2>Propriété intellectuelle</h2>
+        <p>L’ensemble des contenus du site (textes, logos, graphismes, plans, visuels, images) est la propriété de Nesher Immobilier ou de ses partenaires, et est protégé par la législation en vigueur sur la propriété intellectuelle. Toute reproduction, représentation, modification ou exploitation, totale ou partielle, sans autorisation écrite préalable est interdite.</p>
+        <p>Certaines images illustratives proviennent de banques d’images libres de droits (Unsplash) et restent la propriété de leurs auteurs.</p>
+
+        <h2>Responsabilité</h2>
+        <p>Nesher Immobilier s’efforce de fournir des informations exactes et à jour, mais ne peut garantir l’absence d’erreurs ou d’omissions. Les informations présentées sur le site (projets, visuels, chiffres) sont données à titre indicatif et ne constituent pas une offre contractuelle. Nesher Immobilier ne saurait être tenue responsable des dommages résultant de l’accès au site ou de son utilisation, ni du contenu des sites tiers vers lesquels il renvoie.</p>
+
+        <h2>Données personnelles</h2>
+        <p>Le traitement de vos données personnelles est détaillé dans notre <a href="confidentialite.html">politique de confidentialité</a>.</p>
+
+        <h2>Droit applicable</h2>
+        <p>Le présent site est soumis au droit ivoirien. En cas de litige, et à défaut de résolution amiable, les tribunaux compétents d’Abidjan seront seuls compétents.</p>
+
+        <h2>Contact</h2>
+        <p>Pour toute question concernant ces mentions légales : <a href="mailto:hi@nesher.com">hi@nesher.com</a>.</p>
+        <p><em>Dernière mise à jour : octobre 2026.</em></p>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <a href="apropos.html" class="footer-link">À propos</a>
+                    <a href="projet.html" class="footer-link">Projets</a>
+                    <a href="galerie.html" class="footer-link">Galerie</a>
+                    <a href="#reviews" class="footer-link">Avis</a>
+                </div> 
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:hi@nesher.com" class="footer-link">hi@nesher.com</a>
+                    <a href="#" class="footer-link">Twitter</a>
+                    <a href="#" class="footer-link">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <form class="newsletter-form" novalidate>
+                        <div class="form-group">
+                            <label>Votre adresse e-mail</label>
+                            <input type="email" name="email" autocomplete="email" inputmode="email" placeholder="vous@exemple.com" required>
+                        </div>
+                        <div class="nl-hp" aria-hidden="true"><label>Ne pas remplir</label><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+                        <button type="submit">S’abonner</button>
+                        <p class="nl-status" role="status" aria-live="polite"></p>
+                        <p class="nl-note">En vous abonnant, vous acceptez de recevoir nos actualités. Désinscription à tout moment. <a href="confidentialite.html">Confidentialité</a></p>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Politique de confidentialité</a></div>
+                <p>© 2026 Nesher Immobilier. Tous droits réservés. Développé par HUEHA</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="fab-group">
+        <button class="fab fab-top show" id="fabTop" aria-label="Retour en haut" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 5l-7 7h4v7h6v-7h4z"/></svg></button>
+        <a class="fab fab-call" href="tel:+225XXXXXXXXXX" aria-label="Appeler"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></a>
+        <a class="fab fab-wa" href="https://wa.me/225XXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg></a>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+            document.querySelector('.menu-toggle').classList.toggle('active');
+        }
+        function closeMenu() {
+            document.getElementById('navMenu').classList.remove('active');
+            document.querySelector('.menu-toggle').classList.remove('active');
+        }
+    </script>
+    <script src="newsletter.js"></script>
+</body>
+</html>

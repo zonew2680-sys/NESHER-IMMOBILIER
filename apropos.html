@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos | Nesher Immobilier</title>
+    <meta name="description" content="Découvrez Nesher Immobilier : notre histoire, nos engagements, notre méthode et notre équipe.">
+    <link rel="shortcut icon" href="favicon.webp" type="image/webp">
+    <meta name="theme-color" content="#175746">
+    <link rel="stylesheet" href="mod.css">
+    <link rel="stylesheet" href="pages.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body id="top" class="inner-page">
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo"><a href="index.html" class="logo-link" aria-label="Nesher Immobilier – Accueil"><img src="img/logo.webp" alt="Nesher Immobilier"></a> </div>
+            <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navMenu" aria-expanded="false" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+            <ul id="navMenu">
+                <li><a href="apropos.html" onclick="closeMenu()">À propos</a></li>
+                <li><a href="projet.html" onclick="closeMenu()">Projets</a></li>
+                <li><a href="galerie.html" onclick="closeMenu()">Galerie</a></li>
+                <li><a href="index.html#contact" onclick="closeMenu()">Contact</a></li>
+                <li><a href="index.html#contact" class="nav-cta" onclick="closeMenu()">Demander un devis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- En-tête de page -->
+    <header class="page-hero" style="--hero-img: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600&q=80')">
+        <div class="container">
+            <p class="small-heading">Nesher Immobilier</p>
+            <h1>À propos</h1>
+            <p class="page-hero-lead">Une équipe qui allie architecture, rigueur technique et connaissance du marché immobilier.</p>
+        </div>
+    </header>
+
+    <!-- Histoire -->
+    <section id="about">
+        <div class="container">
+            <div class="about-grid">
+                <h2>Notre histoire</h2>
+                <div>
+                    <div class="about-blocks">
+                        <div class="about-block"><p>Nesher conçoit et réalise des espaces de vie modernes, durables et pensés pour ceux qui les habitent. De l’idée initiale à la remise des clés, nous vous accompagnons à chaque étape.</p></div>
+                        <div class="about-block"><p>Notre équipe allie vision architecturale, rigueur technique et connaissance du marché immobilier pour valoriser durablement votre investissement.</p></div>
+                        <div class="about-block"><p>Nous travaillons aussi bien avec des particuliers qui construisent ou rénovent leur logement qu’avec des investisseurs qui souhaitent valoriser un bien.</p></div>
+                    </div>
+                    <img class="page-image" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1200&q=80" alt="Intérieur conçu par Nesher">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engagements -->
+    <section class="band">
+        <div class="container">
+            <h2>Nos engagements</h2>
+            <div class="values">
+                <div class="value"><h3>Durabilité</h3><p>Matériaux, orientation, ventilation : chaque bâtiment est pensé pour rester confortable et économe dans le temps.</p></div>
+                <div class="value"><h3>Rigueur</h3><p>Plans, budgets, délais : chaque décision est documentée et suivie, du premier croquis au dernier contrôle.</p></div>
+                <div class="value"><h3>Écoute</h3><p>Votre façon d’habiter guide le projet. Nous partons de vos usages avant de parler de style.</p></div>
+                <div class="value"><h3>Transparence</h3><p>Vous savez où en est le chantier, ce qu’il coûte et ce qu’il reste à décider.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Méthode -->
+    <section>
+        <div class="container">
+            <h2>Notre façon de travailler</h2>
+            <ol class="steps">
+                <li class="step"><h3>Écoute</h3><p>Un premier rendez-vous pour comprendre votre projet, votre budget et vos contraintes.</p></li>
+                <li class="step"><h3>Conception</h3><p>Plans, volumes et matériaux sont étudiés avec vous, avec des visuels 3D pour décider en confiance.</p></li>
+                <li class="step"><h3>Réalisation</h3><p>Nous coordonnons les intervenants et contrôlons la qualité, les délais et le budget.</p></li>
+                <li class="step"><h3>Remise des clés</h3><p>Réception du chantier, levée des réserves et remise des clés d’un espace prêt à vivre.</p></li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Chiffres -->
+    <section class="band">
+        <div class="container">
+            <p class="small-heading">En chiffres</p>
+            <div class="stats">
+                <div><div class="stat-number">316+</div><div class="stat-label">Projets réalisés</div></div>
+                <div><div class="stat-number">740+</div><div class="stat-label">Clients satisfaits</div></div>
+                <div><div class="stat-number">215+</div><div class="stat-label">Transactions cette année</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Équipe -->
+    <section id="team">
+        <div class="container">
+            <p class="small-heading">Les visages derrière Nesher</p>
+            <h2>Notre équipe</h2>
+            <div class="team-grid team-grid--3">
+                <article class="team-member">
+                    <img src="img/team-placeholder.svg" alt="Photo de Prénom Nom" class="team-photo is-placeholder">
+                    <h3>Prénom Nom</h3>
+                    <p class="team-role">Architecte principal</p>
+                </article>
+                <article class="team-member">
+                    <img src="img/team-placeholder.svg" alt="Photo de Prénom Nom" class="team-photo is-placeholder">
+                    <h3>Prénom Nom</h3>
+                    <p class="team-role">Designer d’intérieur</p>
+                </article>
+                <article class="team-member">
+                    <img src="img/team-placeholder.svg" alt="Photo de Prénom Nom" class="team-photo is-placeholder">
+                    <h3>Prénom Nom</h3>
+                    <p class="team-role">Chef de projet</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appel à l'action -->
+    <section class="cta-band">
+        <div class="container">
+            <h2>Un projet en tête ?</h2>
+            <p>Parlez-nous de votre terrain, de votre logement ou de votre investissement. Nous revenons vers vous rapidement.</p>
+            <a href="index.html#contact" class="btn btn-light">Prendre rendez-vous</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <a href="apropos.html" class="footer-link">À propos</a>
+                    <a href="projet.html" class="footer-link">Projets</a>
+                    <a href="galerie.html" class="footer-link">Galerie</a>
+                    <a href="index.html#reviews" class="footer-link">Avis</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:hi@nesher.com" class="footer-link">hi@nesher.com</a>
+                    <a href="#" class="footer-link">Twitter</a>
+                    <a href="#" class="footer-link">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <form class="newsletter-form" novalidate>
+                        <div class="form-group">
+                            <label>Votre adresse e-mail</label>
+                            <input type="email" name="email" autocomplete="email" inputmode="email" placeholder="vous@exemple.com" required>
+                        </div>
+                        <div class="nl-hp" aria-hidden="true"><label>Ne pas remplir</label><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+                        <button type="submit">S’abonner</button>
+                        <p class="nl-status" role="status" aria-live="polite"></p>
+                        <p class="nl-note">En vous abonnant, vous acceptez de recevoir nos actualités. Désinscription à tout moment. <a href="confidentialite.html">Confidentialité</a></p>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Politique de confidentialité</a></div>
+                <p>© 2026 Nesher Immobilier. Tous droits réservés. Développé par HUEHA</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Boutons d'action flottants (remplacez XXXXXXXXXX par votre numéro, format international sans +) -->
+    <div class="fab-group">
+        <button class="fab fab-top" id="fabTop" aria-label="Retour en haut" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 5l-7 7h4v7h6v-7h4z"/></svg></button>
+        <a class="fab fab-call" href="tel:+225XXXXXXXXXX" aria-label="Appeler"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></a>
+        <a class="fab fab-wa" href="https://wa.me/225XXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg></a>
+    </div>
+
+    <script src="site-config.js"></script>
+    <script src="moder.js"></script>
+    <script src="site-enhancements.js" defer></script>
+    <script src="pages.js"></script>
+    <script src="newsletter.js"></script>
+</body>
+</html>
