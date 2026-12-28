@@ -10,15 +10,15 @@
     <link rel="stylesheet" href="mod.css">
     <link rel="stylesheet" href="responsive.css">
 </head>
-<body id="top">
+<body id="top" class="inner-page">
     <nav class="scrolled">
         <div class="container">
             <div class="logo"><a href="index.html" class="logo-link" aria-label="Nesher Immobilier – Accueil"><img src="img/logo.webp" alt="Nesher Immobilier"></a></div>
-            <div class="menu-toggle" onclick="toggleMenu()">
+            <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navMenu" aria-expanded="false" onclick="toggleMenu()">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
             <ul id="navMenu">
                 <li><a href="apropos.html" onclick="closeMenu()">À propos</a></li>
                 <li><a href="projet.html" onclick="closeMenu()">Projets</a></li>
@@ -87,13 +87,11 @@
                     <a href="apropos.html" class="footer-link">À propos</a>
                     <a href="projet.html" class="footer-link">Projets</a>
                     <a href="galerie.html" class="footer-link">Galerie</a>
-                    <a href="#reviews" class="footer-link">Avis</a>
+                    <a href="index.html#reviews" class="footer-link">Avis</a>
                 </div>
                 <div class="footer-section">
                     <h3>Contact</h3>
                     <a href="mailto:hi@nesher.com" class="footer-link">hi@nesher.com</a>
-                    <a href="#" class="footer-link">Twitter</a>
-                    <a href="#" class="footer-link">LinkedIn</a>
                 </div>
                 <div class="footer-section">
                     <h3>Newsletter</h3>
@@ -122,16 +120,8 @@
         <a class="fab fab-wa" href="https://wa.me/225XXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg></a>
     </div>
 
-    <script>
-        function toggleMenu() {
-            document.getElementById('navMenu').classList.toggle('active');
-            document.querySelector('.menu-toggle').classList.toggle('active');
-        }
-        function closeMenu() {
-            document.getElementById('navMenu').classList.remove('active');
-            document.querySelector('.menu-toggle').classList.remove('active');
-        }
-    </script>
+    <script src="site-config.js"></script>
+    <script src="site-enhancements.js"></script>
     <script src="newsletter.js"></script>
 </body>
 </html>

@@ -169,3 +169,5 @@ nav.scrolled .logo-wordmark{color:var(--nesher-green)}
 .image-unavailable{background:#e9efeb;min-height:100px;object-fit:contain}
 .contact-status{margin-top:14px;color:var(--nesher-muted);font-size:13px;line-height:1.6}
 .service-header:focus-visible{outline-offset:6px}
+
+a.gallery-item{display:block}

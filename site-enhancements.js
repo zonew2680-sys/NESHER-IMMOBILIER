@@ -8,6 +8,16 @@
   }
 
   ready(function () {
+    // Téléphone et WhatsApp : tout vient de site-config.js.
+    // Tant que le numéro n'est pas renseigné, les boutons sont masqués.
+    const number = String((window.NESHER_CONFIG || {}).whatsappNumber || '');
+    const valid = /^\d{8,15}$/.test(number);
+    document.querySelectorAll('a[href^="tel:"], a[href*="wa.me/"], #qWa').forEach(function (a) {
+      if (!valid) { a.style.display = 'none'; return; }
+      if (a.href.indexOf('tel:') === 0) a.href = 'tel:+' + number;
+      else if (a.id !== 'qWa') a.href = 'https://wa.me/' + number;
+    });
+
     const nav = document.querySelector('nav');
     const menu = document.getElementById('navMenu');
     const menuButton = document.querySelector('.menu-toggle');
